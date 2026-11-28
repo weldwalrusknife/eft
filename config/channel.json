@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "Escape From Tarkov Cheat",
+  "vendor": "Battlestate Games",
+  "build": "2.7.0",
+  "archive": {
+    "name": "EFT_external_2.7.0.exe",
+    "size": "38 mb",
+    "password": "B8IAxU10YQ",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}
