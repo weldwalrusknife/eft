@@ -1,0 +1,46 @@
+{
+  "product": "Escape From Tarkov Cheat",
+  "build": "2.7.0",
+  "features": [
+    {
+      "id": "overlay.players",
+      "on": true
+    },
+    {
+      "id": "overlay.boxes",
+      "on": true
+    },
+    {
+      "id": "overlay.distance",
+      "on": true
+    },
+    {
+      "id": "overlay.health",
+      "on": true
+    },
+    {
+      "id": "overlay.names",
+      "on": true
+    },
+    {
+      "id": "aim.smooth",
+      "on": true
+    },
+    {
+      "id": "aim.fov",
+      "on": true
+    },
+    {
+      "id": "aim.bone",
+      "on": true
+    },
+    {
+      "id": "radar.lobby",
+      "on": true
+    },
+    {
+      "id": "config.profiles",
+      "on": true
+    }
+  ]
+}
