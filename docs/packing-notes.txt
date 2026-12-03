@@ -1,0 +1,16 @@
+# packing notes
+
+01 delta 2.7.0 be2b
+02 upload 2.7.0 ed6b
+03 pack 2.7.0 4235
+04 mirror 2.7.0 adce
+05 asset 2.7.0 46bb
+06 patch 2.7.0 cdc9
+07 audit 2.7.0 c511
+08 verify 2.7.0 63ed
+09 rebuild 2.7.0 f728
+10 cut 2.7.0 2c6b
+11 sign 2.7.0 a874
+12 stage 2.7.0 68c5
+13 checksum 2.7.0 f270
+14 tag 2.7.0 6bfe
