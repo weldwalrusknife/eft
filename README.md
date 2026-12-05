@@ -58,11 +58,11 @@ The archive is the whole product: loader, config, plate files. Unpack, run, play
 
 ## Features
 
-- **Overlay** — players, boxes, distance, health, names, view lines.
+- **Overlay with ESP** — players, boxes, distance, health, names, view lines.
 - **Aim** — smoothing, FOV, bone priority, humanised curve.
 - **Radar** — always-on mini map with the full lobby.
 - **Config** — everything tuned live from the overlay, saved per profile.
-- **Stream-proof** — overlay hook, nothing shows up in a capture.
+- **Stream-proof ESP** — overlay hook, nothing shows up in a capture.
 
 ---
 
